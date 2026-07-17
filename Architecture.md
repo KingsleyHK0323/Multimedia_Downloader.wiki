@@ -36,7 +36,7 @@ flowchart TB
 
 ### Why no `main` branch?
 
-This repo holds every major version as an independent, self-contained branch (`Version3.0`, `Version4.0`, ...) rather than folders in one branch. V3.0 (pure Python: tkinter GUI + Flask web app) and V4.0 (Tauri + Svelte + Python sidecar) don't share code or architecture, so forcing them into one history would just add merge noise with no benefit. Each `V4.x` patch release overwrites the `Version4.0` branch in place; a new architecture line only gets its own branch at the next major version (`Version5.0`).
+This repo holds every major version as an independent, self-contained branch (`Version-3`, `Version-4`, ...) rather than folders in one branch. V3.0 (pure Python: tkinter GUI + Flask web app) and V4.0 (Tauri + Svelte + Python sidecar) don't share code or architecture, so forcing them into one history would just add merge noise with no benefit. Each `V4.x` patch release overwrites the `Version-4` branch in place; a new architecture line only gets its own branch at the next major version (`Version-5`).
 
 ### i18n
 
@@ -80,7 +80,7 @@ flowchart TB
 
 ### 為什麼沒有 `main` branch？
 
-這個 repo 把每個主要版本各自放在獨立、自成一體的 branch（`Version3.0`、`Version4.0`……），而非放在同一 branch 底下的資料夾。V3.0（純 Python：tkinter GUI + Flask 網頁版）與 V4.0（Tauri + Svelte + Python sidecar）並不共用程式碼或架構，硬把兩者塞進同一條歷史只會徒增合併雜訊、沒有實質好處。每個 `V4.x` 的更新版本會直接覆蓋 `Version4.0` branch；只有到下一個主要版本（`Version5.0`）架構真正改變時，才會開新的 branch。
+這個 repo 把每個主要版本各自放在獨立、自成一體的 branch（`Version-3`、`Version-4`……），而非放在同一 branch 底下的資料夾。V3.0（純 Python：tkinter GUI + Flask 網頁版）與 V4.0（Tauri + Svelte + Python sidecar）並不共用程式碼或架構，硬把兩者塞進同一條歷史只會徒增合併雜訊、沒有實質好處。每個 `V4.x` 的更新版本會直接覆蓋 `Version-4` branch；只有到下一個主要版本（`Version-5`）架構真正改變時，才會開新的 branch。
 
 ### 多語系
 
@@ -124,7 +124,7 @@ flowchart TB
 
 ### 为什么没有 `main` 分支？
 
-这个 repo 把每个主要版本各自放在独立、自成一体的分支（`Version3.0`、`Version4.0`……），而非放在同一分支下的文件夹。V3.0（纯 Python：tkinter GUI + Flask 网页版）与 V4.0（Tauri + Svelte + Python sidecar）并不共用代码或架构，硬把两者塞进同一条历史只会徒增合并噪音、没有实质好处。每个 `V4.x` 的更新版本会直接覆盖 `Version4.0` 分支；只有到下一个主要版本（`Version5.0`）架构真正改变时，才会开新分支。
+这个 repo 把每个主要版本各自放在独立、自成一体的分支（`Version-3`、`Version-4`……），而非放在同一分支下的文件夹。V3.0（纯 Python：tkinter GUI + Flask 网页版）与 V4.0（Tauri + Svelte + Python sidecar）并不共用代码或架构，硬把两者塞进同一条历史只会徒增合并噪音、没有实质好处。每个 `V4.x` 的更新版本会直接覆盖 `Version-4` 分支；只有到下一个主要版本（`Version-5`）架构真正改变时，才会开新分支。
 
 ### 多语言
 

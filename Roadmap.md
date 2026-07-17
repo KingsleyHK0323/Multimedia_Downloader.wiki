@@ -8,10 +8,10 @@
 
 This is the public-facing summary. Nothing here is a promise of a ship date — it reflects current intent and may shift.
 
-### v4.1 (next)
+### v4.1 (current) — shipped
 
-- **Fix the AI Assistant runtime error** — the AI Assistant panel currently errors when run from the packaged desktop build (see [FAQ](FAQ#known-issues)). Root-caused and scheduled, not yet fixed.
-- **Real deployable web version** — today the frontend only fully works inside the Tauri desktop shell; in a plain browser it falls back to mock/demo data. v4.1 adds a real HTTP/WebSocket backend so the same UI works standalone in a browser, reusing the existing engine sidecar's request/response schema. As a side effect, this also makes the app usable from a phone browser ahead of native mobile apps.
+- ✅ **AI Assistant fixed** — the runtime error was caused by two OpenRouter model slugs being delisted upstream; they were swapped for current free models. The AI Assistant works on the packaged build again.
+- ✅ **Real deployable web version** — a Flask + Server-Sent-Events backend (`web_app.py`) now runs the *same* UI as a standalone web app driving the real engine (real yt-dlp / ffmpeg, not the browser mock). It reuses the desktop's command/event protocol — only the transport changes. Also gives phone-browser access ahead of native mobile apps. See [Run as a web app](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/README.md) in the README.
 
 ### v5.0 (later)
 
@@ -27,10 +27,10 @@ This is the public-facing summary. Nothing here is a promise of a ship date — 
 
 這是對外公開的摘要版本。這裡的內容不是發布日期的承諾——僅反映目前的規劃方向，可能會調整。
 
-### v4.1（下一版）
+### v4.1（目前版本）— 已推出
 
-- **修復 AI 助手運行時錯誤**——目前從封裝好的桌面版執行 AI 助手面板會出錯（見 [FAQ](FAQ#known-issues-已知限制)）。已找到根因並排入計畫，尚未修復。
-- **正式可部署的網頁版**——目前前端只有在 Tauri 桌面外殼內才能完整運作，純瀏覽器環境會退回模擬/展示資料。v4.1 會加入真正的 HTTP/WebSocket 後端，讓同一套 UI 能獨立在瀏覽器中運作，並沿用現有引擎 sidecar 的請求/回應格式。附帶效果是：在原生手機 App 推出之前，也能先從手機瀏覽器使用。
+- ✅ **AI 助手已修復**——運行時錯誤的原因是兩個 OpenRouter 模型 slug 被上游下架，已換成現行免費模型。AI 助手在打包版上恢復正常。
+- ✅ **正式可部署的網頁版**——Flask + Server-Sent-Events 後端（`web_app.py`）現在能以獨立網頁版執行**同一套** UI，驅動真正的引擎（真 yt-dlp / ffmpeg，非瀏覽器模擬）。它重用桌面版的指令/事件協定，只換傳輸層。也順帶讓手機瀏覽器可用，先於原生手機 App。見 README 的[以網頁版執行](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/README.md)。
 
 ### v5.0（更之後）
 
@@ -46,10 +46,10 @@ This is the public-facing summary. Nothing here is a promise of a ship date — 
 
 这是对外公开的摘要版本。这里的内容不是发布日期的承诺——仅反映目前的规划方向，可能会调整。
 
-### v4.1（下一版）
+### v4.1（当前版本）— 已推出
 
-- **修复 AI 助手运行时错误**——目前从打包好的桌面版运行 AI 助手面板会出错（见 [FAQ](FAQ#known-issues-已知限制)）。已定位根因并排入计划，尚未修复。
-- **正式可部署的网页版**——目前前端只有在 Tauri 桌面外壳内才能完整运作，纯浏览器环境会退回模拟/演示数据。v4.1 会加入真正的 HTTP/WebSocket 后端，让同一套 UI 能独立在浏览器中运行，并沿用现有引擎 sidecar 的请求/响应格式。附带效果是：在原生手机 App 推出之前，也能先从手机浏览器使用。
+- ✅ **AI 助手已修复**——运行时错误的原因是两个 OpenRouter 模型 slug 被上游下架，已换成现行免费模型。AI 助手在打包版上恢复正常。
+- ✅ **正式可部署的网页版**——Flask + Server-Sent-Events 后端（`web_app.py`）现在能以独立网页版运行**同一套** UI，驱动真正的引擎（真 yt-dlp / ffmpeg，非浏览器模拟）。它复用桌面版的指令/事件协议，只换传输层。也顺带让手机浏览器可用，先于原生手机 App。见 README 的[以网页版运行](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/README.md)。
 
 ### v5.0（更之后）
 

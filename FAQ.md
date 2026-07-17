@@ -8,13 +8,13 @@
 
 ### Known issues
 
-- **AI Assistant errors at runtime (v4.0.0).** The other three tabs (Video Download, Music Download, Format Conversion, Run Log) are fully tested and working in the packaged installer. The AI Assistant panel currently throws an error when invoked from the packaged build. Since it's an optional, low-usage feature, the fix is scheduled for **v4.1** rather than blocking the v4.0.0 release. Track progress on [Roadmap](Roadmap#v41-next).
+- **AI Assistant runtime error — fixed in v4.1.** In the v4.0.0 build the AI Assistant panel errored when invoked, because two of its OpenRouter model slugs had been delisted upstream. **v4.1 swaps them for current free models and the AI Assistant works again.** (The other tabs — Video/Music Download, Format Conversion, Run Log — were always fine.)
 - **Linux/macOS installers aren't built yet.** Only Windows installers (NSIS `.exe`, MSI) are currently published. The app is cross-platform capable (Tauri + Python), but building/testing on those OSes hasn't happened yet.
 
 ### Licensing
 
-- **This project's own code** (Rust shell, Svelte frontend, Python engine, i18n, etc.) is **MIT licensed** — see [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/LICENSE).
-- **Bundled ffmpeg is GPLv3** (built with `--enable-gpl --enable-libx264 --enable-libx265`, among other GPL-licensed components). The app invokes it as a separate subprocess — it isn't statically or dynamically linked into the app's own binary — so GPLv3 doesn't propagate to this project's own code. It does mean the *ffmpeg binary itself* carries GPLv3 obligations (full license text + a source-availability notice), which are included in [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/THIRD-PARTY-NOTICES.md).
+- **This project's own code** (Rust shell, Svelte frontend, Python engine, i18n, etc.) is **MIT licensed** — see [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/LICENSE).
+- **Bundled ffmpeg is GPLv3** (built with `--enable-gpl --enable-libx264 --enable-libx265`, among other GPL-licensed components). The app invokes it as a separate subprocess — it isn't statically or dynamically linked into the app's own binary — so GPLv3 doesn't propagate to this project's own code. It does mean the *ffmpeg binary itself* carries GPLv3 obligations (full license text + a source-availability notice), which are included in [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/THIRD-PARTY-NOTICES.md).
 - **yt-dlp** is used as a library dependency (Unlicense/public-domain-style license) — no copyleft implications.
 
 ### Why does the AI Assistant need my own API key?
@@ -39,13 +39,13 @@ This tool is intended for downloading content you have the right to download (e.
 
 ### 已知問題
 
-- **AI 助手運行時會出錯（v4.0.0）。** 其餘三個分頁（影片下載、音樂下載、格式轉換）及運行日誌，在封裝好的安裝檔中皆已完整測試並正常運作。AI 助手面板目前從封裝版執行時會拋出錯誤。由於這是選用、使用頻率較低的功能，修復排入 **v4.1**，不影響 v4.0.0 的發布。進度見 [Roadmap](Roadmap#v41下一版)。
+- **AI 助手運行時錯誤——已在 v4.1 修復。** v4.0.0 版本中 AI 助手面板一執行就會出錯，原因是它的兩個 OpenRouter 模型 slug 被上游下架。**v4.1 已換成現行免費模型，AI 助手恢復正常。**（其餘分頁——影片/音樂下載、格式轉換、運行日誌——一直都正常。）
 - **尚未建置 Linux/macOS 安裝檔。** 目前只發布 Windows 安裝檔（NSIS `.exe`、MSI）。App 本身具跨平台能力（Tauri + Python），但尚未在這些系統上建置/測試。
 
 ### 授權說明
 
-- **本專案自身程式碼**（Rust 外殼、Svelte 前端、Python 引擎、多語系等）採 **MIT 授權**——見 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/LICENSE)。
-- **內建的 ffmpeg 為 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 授權元件建置）。App 是以獨立子行程方式呼叫它——並未靜態或動態連結進 App 自身的執行檔——因此 GPLv3 不會擴散到本專案自身的程式碼。但這確實表示 *ffmpeg 執行檔本身* 帶有 GPLv3 義務（完整授權文字＋原始碼可取得性聲明），已收錄於 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/THIRD-PARTY-NOTICES.md)。
+- **本專案自身程式碼**（Rust 外殼、Svelte 前端、Python 引擎、多語系等）採 **MIT 授權**——見 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/LICENSE)。
+- **內建的 ffmpeg 為 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 授權元件建置）。App 是以獨立子行程方式呼叫它——並未靜態或動態連結進 App 自身的執行檔——因此 GPLv3 不會擴散到本專案自身的程式碼。但這確實表示 *ffmpeg 執行檔本身* 帶有 GPLv3 義務（完整授權文字＋原始碼可取得性聲明），已收錄於 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/THIRD-PARTY-NOTICES.md)。
 - **yt-dlp** 作為函式庫依賴使用（Unlicense/近似公有領域授權）——沒有 Copyleft 相關影響。
 
 ### 為什麼 AI 助手需要我自己的 API Key？
@@ -70,13 +70,13 @@ AI 助手遵循嚴格的 **規劃 → 檢查 → 確認 → 執行** 流程：�
 
 ### 已知问题
 
-- **AI 助手运行时会出错（v4.0.0）。** 其余三个标签页（视频下载、音乐下载、格式转换）及运行日志，在打包好的安装包中均已完整测试并正常运作。AI 助手面板目前从打包版运行时会抛出错误。由于这是可选、使用频率较低的功能，修复排入 **v4.1**，不影响 v4.0.0 的发布。进度见 [Roadmap](Roadmap#v41下一版)。
+- **AI 助手运行时错误——已在 v4.1 修复。** v4.0.0 版本中 AI 助手面板一运行就会出错，原因是它的两个 OpenRouter 模型 slug 被上游下架。**v4.1 已换成现行免费模型，AI 助手恢复正常。**（其余标签页——视频/音乐下载、格式转换、运行日志——一直都正常。）
 - **尚未构建 Linux/macOS 安装包。** 目前只发布 Windows 安装包（NSIS `.exe`、MSI）。App 本身具备跨平台能力（Tauri + Python），但尚未在这些系统上构建/测试。
 
 ### 许可证说明
 
-- **本项目自身代码**（Rust 外壳、Svelte 前端、Python 引擎、多语言等）采用 **MIT 许可证**——见 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/LICENSE)。
-- **内置的 ffmpeg 为 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 许可组件构建）。App 以独立子进程方式调用它——并未静态或动态链接进 App 自身的可执行文件——因此 GPLv3 不会扩散到本项目自身代码。但这确实意味着 *ffmpeg 可执行文件本身* 带有 GPLv3 义务（完整许可证文本＋源代码可获得性声明），已收录于 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/THIRD-PARTY-NOTICES.md)。
+- **本项目自身代码**（Rust 外壳、Svelte 前端、Python 引擎、多语言等）采用 **MIT 许可证**——见 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/LICENSE)。
+- **内置的 ffmpeg 为 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 许可组件构建）。App 以独立子进程方式调用它——并未静态或动态链接进 App 自身的可执行文件——因此 GPLv3 不会扩散到本项目自身代码。但这确实意味着 *ffmpeg 可执行文件本身* 带有 GPLv3 义务（完整许可证文本＋源代码可获得性声明），已收录于 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/THIRD-PARTY-NOTICES.md)。
 - **yt-dlp** 作为库依赖使用（Unlicense/近似公有领域许可证）——没有 Copyleft 相关影响。
 
 ### 为什么 AI 助手需要我自己的 API Key？

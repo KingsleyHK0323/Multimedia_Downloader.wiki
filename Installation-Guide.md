@@ -53,7 +53,7 @@ Some sites (Douyin, private TikTok/Instagram) need a login cookie:
 
 ### Building from source
 
-See the [Version4.0 README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/README.md#building-from-source-developers) for developer build instructions (Rust, Node, Python required).
+See the [Version-4 README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/README.md#building-from-source-developers) for developer build instructions (Rust, Node, Python required).
 
 ---
 
@@ -106,7 +106,7 @@ See the [Version4.0 README](https://github.com/SpaceSquare640/Multimedia_Downloa
 
 ### 從原始碼建置
 
-開發者建置說明見 [Version4.0 README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/README.md#從原始碼建置開發者)（需 Rust、Node、Python）。
+開發者建置說明見 [Version-4 README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/README.md#從原始碼建置開發者)（需 Rust、Node、Python）。
 
 ---
 
@@ -159,4 +159,4 @@ See the [Version4.0 README](https://github.com/SpaceSquare640/Multimedia_Downloa
 
 ### 从源代码构建
 
-开发者构建说明见 [Version4.0 README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version4.0/README.md#从源代码构建开发者)（需 Rust、Node、Python）。
+开发者构建说明见 [Version-4 README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/README.md#从源代码构建开发者)（需 Rust、Node、Python）。
