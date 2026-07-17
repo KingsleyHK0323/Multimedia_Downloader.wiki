@@ -13,8 +13,8 @@
 
 ### Licensing
 
-- **This project's own code** (Rust shell, Svelte frontend, Python engine, i18n, etc.) is **MIT licensed** — see [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/LICENSE).
-- **Bundled ffmpeg is GPLv3** (built with `--enable-gpl --enable-libx264 --enable-libx265`, among other GPL-licensed components). The app invokes it as a separate subprocess — it isn't statically or dynamically linked into the app's own binary — so GPLv3 doesn't propagate to this project's own code. It does mean the *ffmpeg binary itself* carries GPLv3 obligations (full license text + a source-availability notice), which are included in [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/THIRD-PARTY-NOTICES.md).
+- **This project's own code** (Rust shell, Svelte frontend, Python engine, i18n, etc.) is **MIT licensed** — see [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/LICENSE).
+- **Bundled ffmpeg is GPLv3** (built with `--enable-gpl --enable-libx264 --enable-libx265`, among other GPL-licensed components). The app invokes it as a separate subprocess — it isn't statically or dynamically linked into the app's own binary — so GPLv3 doesn't propagate to this project's own code. It does mean the *ffmpeg binary itself* carries GPLv3 obligations (full license text + a source-availability notice), which are included in [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/THIRD-PARTY-NOTICES.md).
 - **yt-dlp** is used as a library dependency (Unlicense/public-domain-style license) — no copyleft implications.
 
 ### Why does the AI Assistant need my own API key?
@@ -44,8 +44,8 @@ This tool is intended for downloading content you have the right to download (e.
 
 ### 授權說明
 
-- **本專案自身程式碼**（Rust 外殼、Svelte 前端、Python 引擎、多語系等）採 **MIT 授權**——見 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/LICENSE)。
-- **內建的 ffmpeg 為 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 授權元件建置）。App 是以獨立子行程方式呼叫它——並未靜態或動態連結進 App 自身的執行檔——因此 GPLv3 不會擴散到本專案自身的程式碼。但這確實表示 *ffmpeg 執行檔本身* 帶有 GPLv3 義務（完整授權文字＋原始碼可取得性聲明），已收錄於 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/THIRD-PARTY-NOTICES.md)。
+- **本專案自身程式碼**（Rust 外殼、Svelte 前端、Python 引擎、多語系等）採 **MIT 授權**——見 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/LICENSE)。
+- **內建的 ffmpeg 為 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 授權元件建置）。App 是以獨立子行程方式呼叫它——並未靜態或動態連結進 App 自身的執行檔——因此 GPLv3 不會擴散到本專案自身的程式碼。但這確實表示 *ffmpeg 執行檔本身* 帶有 GPLv3 義務（完整授權文字＋原始碼可取得性聲明），已收錄於 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/THIRD-PARTY-NOTICES.md)。
 - **yt-dlp** 作為函式庫依賴使用（Unlicense/近似公有領域授權）——沒有 Copyleft 相關影響。
 
 ### 為什麼 AI 助手需要我自己的 API Key？
@@ -75,8 +75,8 @@ AI 助手遵循嚴格的 **規劃 → 檢查 → 確認 → 執行** 流程：�
 
 ### 许可证说明
 
-- **本项目自身代码**（Rust 外壳、Svelte 前端、Python 引擎、多语言等）采用 **MIT 许可证**——见 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/LICENSE)。
-- **内置的 ffmpeg 为 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 许可组件构建）。App 以独立子进程方式调用它——并未静态或动态链接进 App 自身的可执行文件——因此 GPLv3 不会扩散到本项目自身代码。但这确实意味着 *ffmpeg 可执行文件本身* 带有 GPLv3 义务（完整许可证文本＋源代码可获得性声明），已收录于 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/Version-4/THIRD-PARTY-NOTICES.md)。
+- **本项目自身代码**（Rust 外壳、Svelte 前端、Python 引擎、多语言等）采用 **MIT 许可证**——见 [LICENSE](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/LICENSE)。
+- **内置的 ffmpeg 为 GPLv3**（以 `--enable-gpl --enable-libx264 --enable-libx265` 等 GPL 许可组件构建）。App 以独立子进程方式调用它——并未静态或动态链接进 App 自身的可执行文件——因此 GPLv3 不会扩散到本项目自身代码。但这确实意味着 *ffmpeg 可执行文件本身* 带有 GPLv3 义务（完整许可证文本＋源代码可获得性声明），已收录于 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/THIRD-PARTY-NOTICES.md)。
 - **yt-dlp** 作为库依赖使用（Unlicense/近似公有领域许可证）——没有 Copyleft 相关影响。
 
 ### 为什么 AI 助手需要我自己的 API Key？

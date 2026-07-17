@@ -34,9 +34,9 @@ flowchart TB
 - **ffmpeg**: bundled alongside the packaged app for format conversion and remuxing; invoked as a subprocess, not linked into the binary — see [FAQ](FAQ#licensing) for why that matters for licensing.
 - **AI Orchestrator** (optional, off by default until you add an API key): a small pipeline of separate OpenRouter models — PLANNER drafts a plan, EXECUTOR turns it into concrete engine calls, a deterministic (non-AI) safety guard checks the calls against an allowlist, CHECKER reviews the result, and only after **you click Confirm** does anything touch the filesystem. A SUMMARIZER explains what happened afterward. No step in this pipeline can execute a file operation before your explicit confirmation.
 
-### Why no `main` branch?
+### Branches and releases
 
-This repo holds every major version as an independent, self-contained branch (`Version-3`, `Version-4`, ...) rather than folders in one branch. V3.0 (pure Python: tkinter GUI + Flask web app) and V4.0 (Tauri + Svelte + Python sidecar) don't share code or architecture, so forcing them into one history would just add merge noise with no benefit. Each `V4.x` patch release overwrites the `Version-4` branch in place; a new architecture line only gets its own branch at the next major version (`Version-5`).
+Development happens on a single `main` branch. Each release is a git tag (`v3.0.0`, `v4.0.0`, `v4.1.0`, …) with a matching [GitHub Release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases) that carries the installers. V3 (pure Python: tkinter GUI + Flask web app) and V4 (Tauri + Svelte + Python sidecar) are very different architectures; the older generation stays available through its tag rather than a live branch — to get a specific version's source, check out its tag, e.g. `git checkout v3.0.0`.
 
 ### i18n
 
@@ -78,9 +78,9 @@ flowchart TB
 - **ffmpeg**：與封裝好的 app 一起內建，用於格式轉換與重新封裝；以子行程方式呼叫，並未連結進執行檔本身——授權相關原因見 [FAQ](FAQ#licensing-授權)。
 - **AI 協調器**（選用，預設關閉，需自行加入 API Key）：由多個獨立 OpenRouter 模型組成的小型流水線——PLANNER 起草計畫、EXECUTOR 轉成具體引擎呼叫、一個確定性（非 AI）安全守門機制依白名單檢查呼叫內容、CHECKER 審查結果，**唯有你按下「確認」後**才會真正動到檔案系統。事後由 SUMMARIZER 說明發生了什麼。此流水線中沒有任何一步能在你明確確認前執行檔案操作。
 
-### 為什麼沒有 `main` branch？
+### 分支與發布
 
-這個 repo 把每個主要版本各自放在獨立、自成一體的 branch（`Version-3`、`Version-4`……），而非放在同一 branch 底下的資料夾。V3.0（純 Python：tkinter GUI + Flask 網頁版）與 V4.0（Tauri + Svelte + Python sidecar）並不共用程式碼或架構，硬把兩者塞進同一條歷史只會徒增合併雜訊、沒有實質好處。每個 `V4.x` 的更新版本會直接覆蓋 `Version-4` branch；只有到下一個主要版本（`Version-5`）架構真正改變時，才會開新的 branch。
+開發都在單一 `main` branch 上進行。每個發布版本是一個 git tag（`v3.0.0`、`v4.0.0`、`v4.1.0`……），並對應一個附上安裝檔的 [GitHub Release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases)。V3（純 Python：tkinter GUI + Flask 網頁版）與 V4（Tauri + Svelte + Python sidecar）架構差異很大；舊世代透過它的 tag 保存，而非保留一條活的 branch——要取得某個版本的原始碼，checkout 對應的 tag 即可，例如 `git checkout v3.0.0`。
 
 ### 多語系
 
@@ -122,9 +122,9 @@ flowchart TB
 - **ffmpeg**：与打包好的 app 一起内置，用于格式转换与重新封装；以子进程方式调用，并未链接进可执行文件本身——许可证相关原因见 [FAQ](FAQ#licensing-许可证)。
 - **AI 协调器**（可选，默认关闭，需自行添加 API Key）：由多个独立 OpenRouter 模型组成的小型流水线——PLANNER 起草计划、EXECUTOR 转成具体引擎调用、一个确定性（非 AI）安全守门机制依白名单检查调用内容、CHECKER 审查结果，**只有你点击「确认」后**才会真正动到文件系统。事后由 SUMMARIZER 说明发生了什么。此流水线中没有任何一步能在你明确确认前执行文件操作。
 
-### 为什么没有 `main` 分支？
+### 分支与发布
 
-这个 repo 把每个主要版本各自放在独立、自成一体的分支（`Version-3`、`Version-4`……），而非放在同一分支下的文件夹。V3.0（纯 Python：tkinter GUI + Flask 网页版）与 V4.0（Tauri + Svelte + Python sidecar）并不共用代码或架构，硬把两者塞进同一条历史只会徒增合并噪音、没有实质好处。每个 `V4.x` 的更新版本会直接覆盖 `Version-4` 分支；只有到下一个主要版本（`Version-5`）架构真正改变时，才会开新分支。
+开发都在单一 `main` 分支上进行。每个发布版本是一个 git tag（`v3.0.0`、`v4.0.0`、`v4.1.0`……），并对应一个附上安装包的 [GitHub Release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases)。V3（纯 Python：tkinter GUI + Flask 网页版）与 V4（Tauri + Svelte + Python sidecar）架构差异很大；旧世代通过它的 tag 保存，而非保留一条活的分支——要获取某个版本的源代码，checkout 对应的 tag 即可，例如 `git checkout v3.0.0`。
 
 ### 多语言
 
