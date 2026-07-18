@@ -37,7 +37,7 @@ On first launch you'll see four tabs: **Video Download**, **Music Download**, **
 
 ### 5. Set up the AI Assistant (optional)
 
-> ⚠️ The AI Assistant currently errors at runtime in v4.0.0 — a fix is scheduled for v4.1. See [FAQ](FAQ#known-issues).
+> ℹ️ The v4.0.0 AI Assistant runtime error is **fixed in v4.1** (the delisted OpenRouter planner/summarizer models were swapped for current ones). Use v4.1 or newer.
 
 1. Click the **✨ AI Assistant** button (or `Ctrl/Cmd+K`).
 2. Open **Settings** and paste your own [OpenRouter](https://openrouter.ai/keys) API key — it's stored only on your device, never sent anywhere but OpenRouter.
@@ -104,7 +104,7 @@ Full guide: [termux/README.md](https://github.com/SpaceSquare640/Multimedia_Down
 
 ### 5. 設定 AI 助手（選用）
 
-> ⚠️ v4.0.0 版本中 AI 助手目前運行時會出錯，修復排入 v4.1。見 [FAQ](FAQ#known-issues-已知限制)。
+> ℹ️ v4.0.0 的 AI 助手運行時錯誤**已在 v4.1 修復**（被下架的 OpenRouter planner/summarizer 模型已換成現行版本）。請使用 v4.1 或更新版本。
 
 1. 點擊 **✨ AI 助手** 按鈕（或按 `Ctrl/Cmd+K`）。
 2. 到「設定」貼上你自己的 [OpenRouter](https://openrouter.ai/keys) API Key——僅存於本機裝置，除了 OpenRouter 外不傳送給任何人。
@@ -170,7 +170,7 @@ bash termux/run-web.sh                                                          
 
 ### 5. 设置 AI 助手（可选）
 
-> ⚠️ v4.0.0 版本中 AI 助手目前运行时会出错，修复排入 v4.1。见 [FAQ](FAQ#known-issues-已知限制)。
+> ℹ️ v4.0.0 的 AI 助手运行时错误**已在 v4.1 修复**（被下架的 OpenRouter planner/summarizer 模型已换成现行版本）。请使用 v4.1 或更新版本。
 
 1. 点击 **✨ AI 助手** 按钮（或按 `Ctrl/Cmd+K`）。
 2. 到「设置」粘贴你自己的 [OpenRouter](https://openrouter.ai/keys) API Key——仅保存于本机设备，除 OpenRouter 外不发送给任何人。

@@ -9,7 +9,7 @@
 ### Known issues
 
 - **AI Assistant runtime error — fixed in v4.1.** In the v4.0.0 build the AI Assistant panel errored when invoked, because two of its OpenRouter model slugs had been delisted upstream. **v4.1 swaps them for current free models and the AI Assistant works again.** (The other tabs — Video/Music Download, Format Conversion, Run Log — were always fine.)
-- **Linux/macOS installers aren't built yet.** Only Windows installers (NSIS `.exe`, MSI) are currently published. The app is cross-platform capable (Tauri + Python), but building/testing on those OSes hasn't happened yet.
+- **Installers aren't code-signed.** All three platforms are built and published via CI — Windows (`.exe`/`.msi`), macOS (`.dmg`, Apple Silicon), Linux (`.deb`/`.rpm`/`.AppImage`) — see the [latest release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest). They're unsigned, so Windows SmartScreen or macOS Gatekeeper may warn on first launch (Windows: "More info → Run anyway"; macOS: right-click → Open).
 
 ### Licensing
 
@@ -40,7 +40,7 @@ This tool is intended for downloading content you have the right to download (e.
 ### 已知問題
 
 - **AI 助手運行時錯誤——已在 v4.1 修復。** v4.0.0 版本中 AI 助手面板一執行就會出錯，原因是它的兩個 OpenRouter 模型 slug 被上游下架。**v4.1 已換成現行免費模型，AI 助手恢復正常。**（其餘分頁——影片/音樂下載、格式轉換、運行日誌——一直都正常。）
-- **尚未建置 Linux/macOS 安裝檔。** 目前只發布 Windows 安裝檔（NSIS `.exe`、MSI）。App 本身具跨平台能力（Tauri + Python），但尚未在這些系統上建置/測試。
+- **安裝檔未經程式碼簽章。** 三平台皆由 CI 建置並發布——Windows（`.exe`/`.msi`）、macOS（`.dmg`，Apple Silicon）、Linux（`.deb`/`.rpm`/`.AppImage`），見 [最新 Release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)。因未簽章，首次啟動時 Windows SmartScreen 或 macOS Gatekeeper 可能跳警告（Windows：「其他資訊 → 仍要執行」；macOS：右鍵 → 打開）。
 
 ### 授權說明
 
@@ -71,7 +71,7 @@ AI 助手遵循嚴格的 **規劃 → 檢查 → 確認 → 執行** 流程：�
 ### 已知问题
 
 - **AI 助手运行时错误——已在 v4.1 修复。** v4.0.0 版本中 AI 助手面板一运行就会出错，原因是它的两个 OpenRouter 模型 slug 被上游下架。**v4.1 已换成现行免费模型，AI 助手恢复正常。**（其余标签页——视频/音乐下载、格式转换、运行日志——一直都正常。）
-- **尚未构建 Linux/macOS 安装包。** 目前只发布 Windows 安装包（NSIS `.exe`、MSI）。App 本身具备跨平台能力（Tauri + Python），但尚未在这些系统上构建/测试。
+- **安装包未经代码签名。** 三平台均由 CI 构建并发布——Windows（`.exe`/`.msi`）、macOS（`.dmg`，Apple Silicon）、Linux（`.deb`/`.rpm`/`.AppImage`），见 [最新 Release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)。因未签名，首次启动时 Windows SmartScreen 或 macOS Gatekeeper 可能弹警告（Windows：「更多信息 → 仍要运行」；macOS：右键 → 打开）。
 
 ### 许可证说明
 
