@@ -55,6 +55,20 @@ Some sites (Douyin, private TikTok/Instagram) need a login cookie:
 
 See the [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#building-from-source-developers) for developer build instructions (Rust, Node, Python required).
 
+### Android (Termux)
+
+No desktop app on Android, but you can run the engine from a terminal via
+[Termux](https://termux.dev) — as a CLI or the web UI in your browser:
+
+```bash
+pkg install -y git && git clone https://github.com/SpaceSquare640/Multimedia_Downloader.git
+cd Multimedia_Downloader
+bash termux/run-cli.sh download "https://youtu.be/XXXX" -o ~/storage/downloads -f mp4   # CLI
+bash termux/run-web.sh                                                                  # web UI
+```
+
+Full guide: [termux/README.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/termux/README.md).
+
 ---
 
 ## 繁體中文
@@ -108,6 +122,19 @@ See the [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/ma
 
 開發者建置說明見 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#從原始碼建置開發者)（需 Rust、Node、Python）。
 
+### Android（Termux）
+
+Android 沒有桌面版，但可透過 [Termux](https://termux.dev) 在終端機執行引擎——用 CLI 或手機瀏覽器的 Web 版：
+
+```bash
+pkg install -y git && git clone https://github.com/SpaceSquare640/Multimedia_Downloader.git
+cd Multimedia_Downloader
+bash termux/run-cli.sh download "https://youtu.be/XXXX" -o ~/storage/downloads -f mp4   # CLI
+bash termux/run-web.sh                                                                  # Web 版
+```
+
+完整說明：[termux/README.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/termux/README.md)。
+
 ---
 
 ## 简体中文
@@ -160,3 +187,16 @@ See the [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/ma
 ### 从源代码构建
 
 开发者构建说明见 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#从源代码构建开发者)（需 Rust、Node、Python）。
+
+### Android（Termux）
+
+Android 没有桌面版，但可通过 [Termux](https://termux.dev) 在终端运行引擎——用 CLI 或手机浏览器的 Web 版：
+
+```bash
+pkg install -y git && git clone https://github.com/SpaceSquare640/Multimedia_Downloader.git
+cd Multimedia_Downloader
+bash termux/run-cli.sh download "https://youtu.be/XXXX" -o ~/storage/downloads -f mp4   # CLI
+bash termux/run-web.sh                                                                  # Web 版
+```
+
+完整说明：[termux/README.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/termux/README.md)。
