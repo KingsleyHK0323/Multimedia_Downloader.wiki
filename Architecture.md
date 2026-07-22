@@ -44,7 +44,7 @@ All user-facing strings live in `locales/{en,zh_tw,zh_cn}.json` (165 keys each) 
 
 ### Packaging
 
-`packaging/engine_sidecar.spec` builds the Python engine with PyInstaller in **onedir** mode (not onefile) — onefile's self-extracting startup cost is paid on every spawn, which matters here since a fresh sidecar process starts per operation. `packaging/build-desktop.ps1` orchestrates the full build: PyInstaller → copy ffmpeg alongside it → `tauri build`, producing an NSIS `.exe` and an MSI, both with the engine and ffmpeg bundled inside (no separate install steps for the end user).
+`packaging/engine_sidecar.spec` builds the Python engine with PyInstaller in **onedir** mode (not onefile) — onefile's self-extracting startup cost is paid on every spawn, which matters here since a fresh sidecar process starts per operation. Official builds are produced by `.github/workflows/release.yml`: PyInstaller → stage a static ffmpeg per OS → `tauri build`, producing installers for Windows (NSIS `.exe` / MSI), macOS (`.dmg`), and Linux (`.deb` / `.rpm` / `.AppImage`), all with the engine and ffmpeg bundled inside (no separate install steps for the end user). Pushing a `vX.Y.Z` tag triggers the whole pipeline automatically.
 
 ---
 
@@ -88,7 +88,7 @@ flowchart TB
 
 ### 封裝
 
-`packaging/engine_sidecar.spec` 以 PyInstaller **onedir** 模式（非 onefile）建置 Python 引擎——onefile 每次啟動都要付出自解壓縮的成本，而這裡每次操作都會啟動一個新的 sidecar 行程，因此格外在意這點。`packaging/build-desktop.ps1` 統籌整個建置流程：PyInstaller → 把 ffmpeg 複製到旁邊 → `tauri build`，產出 NSIS `.exe` 與 MSI，兩者都已內建引擎與 ffmpeg（終端使用者不需要另外安裝任何東西）。
+`packaging/engine_sidecar.spec` 以 PyInstaller **onedir** 模式（非 onefile）建置 Python 引擎——onefile 每次啟動都要付出自解壓縮的成本，而這裡每次操作都會啟動一個新的 sidecar 行程，因此格外在意這點。正式安裝檔由 `.github/workflows/release.yml` 產出：PyInstaller → 依平台準備靜態 ffmpeg → `tauri build`，產出 Windows（NSIS `.exe` / MSI）、macOS（`.dmg`）、Linux（`.deb` / `.rpm` / `.AppImage`）安裝檔，皆已內建引擎與 ffmpeg（終端使用者不需要另外安裝任何東西）。推送 `vX.Y.Z` tag 即會自動觸發整條流程。
 
 ---
 
@@ -132,4 +132,4 @@ flowchart TB
 
 ### 打包
 
-`packaging/engine_sidecar.spec` 以 PyInstaller **onedir** 模式（非 onefile）构建 Python 引擎——onefile 每次启动都要付出自解压的成本，而这里每次操作都会启动一个新的 sidecar 进程，因此格外在意这点。`packaging/build-desktop.ps1` 统筹整个构建流程：PyInstaller → 把 ffmpeg 复制到旁边 → `tauri build`，产出 NSIS `.exe` 与 MSI，两者都已内置引擎与 ffmpeg（终端用户不需要另外安装任何东西）。
+`packaging/engine_sidecar.spec` 以 PyInstaller **onedir** 模式（非 onefile）构建 Python 引擎——onefile 每次启动都要付出自解压的成本，而这里每次操作都会启动一个新的 sidecar 进程，因此格外在意这点。正式安装包由 `.github/workflows/release.yml` 产出：PyInstaller → 按平台准备静态 ffmpeg → `tauri build`，产出 Windows（NSIS `.exe` / MSI）、macOS（`.dmg`）、Linux（`.deb` / `.rpm` / `.AppImage`）安装包，均已内置引擎与 ffmpeg（终端用户不需要另外安装任何东西）。推送 `vX.Y.Z` tag 即会自动触发整条流程。
