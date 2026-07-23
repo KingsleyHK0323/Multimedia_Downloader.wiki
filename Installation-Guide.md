@@ -19,7 +19,7 @@ Both install the exact same app; ffmpeg and the Python engine are bundled inside
 
 Run the installer and follow the prompts. Launch **Multimedia Downloader** from the Start Menu when done.
 
-On first launch you'll see four tabs: **Video Download**, **Music Download**, **Format Conversion**, **Run Log**.
+On first launch you'll see four tabs: **Video Download**, **Music Download**, **Format Conversion**, **Run Log**. The header also has a **book icon** that opens an in-app **User Manual** with a quick reference for every feature, in all three languages.
 
 ### 3. Download a video or audio file
 
@@ -86,7 +86,7 @@ Full guide: [termux/README.md](https://github.com/SpaceSquare640/Multimedia_Down
 
 執行安裝檔並依提示完成。完成後從開始選單啟動 **Multimedia Downloader**。
 
-首次啟動會看到四個分頁：**影片格式下載**、**音樂格式下載**、**格式轉換**、**程式運行日誌**。
+首次啟動會看到四個分頁：**影片格式下載**、**音樂格式下載**、**格式轉換**、**程式運行日誌**。頁首還有一個**書本圖示**，可開啟 App 內建的**使用手冊**，提供各功能的快速說明，支援三語。
 
 ### 3. 下載影片或音訊
 
@@ -152,7 +152,7 @@ bash termux/run-web.sh                                                          
 
 运行安装包并按提示完成。完成后从开始菜单启动 **Multimedia Downloader**。
 
-首次启动会看到四个标签页：**视频格式下载**、**音乐格式下载**、**格式转换**、**程序运行日志**。
+首次启动会看到四个标签页：**视频格式下载**、**音乐格式下载**、**格式转换**、**程序运行日志**。页首还有一个**书本图标**，可打开 App 内置的**使用手册**，提供各功能的快速说明，支持三语。
 
 ### 3. 下载视频或音频
 

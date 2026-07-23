@@ -10,17 +10,21 @@ Welcome! This wiki has deeper documentation than the [README](https://github.com
 
 | Page | What's there |
 | --- | --- |
-| [Installation Guide](Installation-Guide) | Step-by-step install & first-run walkthrough for V4.0 |
+| [Installation Guide](Installation-Guide) | Step-by-step install & first-run walkthrough |
 | [Architecture](Architecture) | How the app is built, and why |
-| [Roadmap](Roadmap) | What's planned for v4.1 and v5.0 |
+| [Roadmap](Roadmap) | Shipped versions and what's planned next |
 | [FAQ](FAQ) | Common questions, known issues, licensing notes |
 
 ### Which version?
 
-- **[V4.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/main)** — current, recommended. Native desktop app (Windows/Linux/macOS) with an AI assistant. [Download the installer](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest).
+- **V4.x (current, recommended)** — native desktop app (Windows/Linux/macOS) with an AI assistant, plus a deployable web version and Android/Termux support. [Download the latest release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest) · see [Roadmap](Roadmap) for what shipped in each version.
 - **[V3.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/v3.0.0)** — legacy, still functional. Python tkinter GUI + Flask web app.
 
 The latest code is on `main`; each past release is preserved as a git tag (see [Architecture](Architecture#branches-and-releases)).
+
+### Language
+
+This wiki is maintained in English, 繁體中文, and 简体中文. The main repo's `README.md`/`CHANGELOG.md` are English-only starting from v4.2.3 — this wiki (and the app's own in-product language switcher) remain the tri-lingual home for documentation.
 
 ### License
 
@@ -34,17 +38,21 @@ MIT for this project's own code; the bundled ffmpeg is GPLv3. See [THIRD-PARTY-N
 
 | 頁面 | 內容 |
 | --- | --- |
-| [Installation Guide](Installation-Guide) | V4.0 的詳細安裝與首次使用步驟 |
+| [Installation Guide](Installation-Guide) | 詳細安裝與首次使用步驟 |
 | [Architecture](Architecture) | 這個 app 怎麼建的、為什麼這樣設計 |
-| [Roadmap](Roadmap) | v4.1 與 v5.0 的規劃 |
+| [Roadmap](Roadmap) | 已推出的版本與後續規劃 |
 | [FAQ](FAQ) | 常見問題、已知限制、授權說明 |
 
 ### 該用哪一版？
 
-- **[V4.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/main)** — 目前版本，推薦使用。原生桌面 app（Windows/Linux/macOS），含 AI 助手。[下載安裝檔](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)。
+- **V4.x（目前版本，推薦使用）** — 原生桌面 app（Windows/Linux/macOS），含 AI 助手，另有可部署的網頁版與 Termux Android 支援。[下載最新版](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)．各版本內容見 [Roadmap](Roadmap)。
 - **[V3.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/v3.0.0)** — 舊版，仍可運作。Python tkinter GUI + Flask 網頁版。
 
 最新程式碼在 `main` 上；每個過往版本以 git tag 保存（見 [Architecture](Architecture#分支與發布)）。
+
+### 語言
+
+這個 wiki 維持英文、繁體中文、简体中文三語。主 repo 的 `README.md`／`CHANGELOG.md` 從 v4.2.3 起改為僅英文——這個 wiki（以及 App 內建的語言切換器）繼續是三語文件的所在地。
 
 ### 授權
 
@@ -58,17 +66,21 @@ MIT for this project's own code; the bundled ffmpeg is GPLv3. See [THIRD-PARTY-N
 
 | 页面 | 内容 |
 | --- | --- |
-| [Installation Guide](Installation-Guide) | V4.0 的详细安装与首次使用步骤 |
+| [Installation Guide](Installation-Guide) | 详细安装与首次使用步骤 |
 | [Architecture](Architecture) | 这个 app 怎么构建的、为什么这样设计 |
-| [Roadmap](Roadmap) | v4.1 与 v5.0 的规划 |
+| [Roadmap](Roadmap) | 已发布的版本与后续规划 |
 | [FAQ](FAQ) | 常见问题、已知限制、许可证说明 |
 
 ### 该用哪一版？
 
-- **[V4.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/main)** — 当前版本，推荐使用。原生桌面 app（Windows/Linux/macOS），含 AI 助手。[下载安装包](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)。
+- **V4.x（当前版本，推荐使用）** — 原生桌面 app（Windows/Linux/macOS），含 AI 助手，另有可部署的网页版与 Termux Android 支持。[下载最新版](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)．各版本内容见 [Roadmap](Roadmap)。
 - **[V3.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/v3.0.0)** — 旧版，仍可运行。Python tkinter GUI + Flask 网页版。
 
 最新代码在 `main` 上；每个过往版本以 git tag 保存（见 [Architecture](Architecture#分支与发布)）。
+
+### 语言
+
+这个 wiki 维持英文、繁體中文、简体中文三语。主 repo 的 `README.md`／`CHANGELOG.md` 从 v4.2.3 起改为仅英文——这个 wiki（以及 App 内置的语言切换器）继续是三语文档的所在地。
 
 ### 许可证
 
