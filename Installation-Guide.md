@@ -120,7 +120,7 @@ Full guide: [termux/README.md](https://github.com/SpaceSquare640/Multimedia_Down
 
 ### 從原始碼建置
 
-開發者建置說明見 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#從原始碼建置開發者)（需 Rust、Node、Python）。
+開發者建置說明見 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#building-from-source-developers)（需 Rust、Node、Python）。
 
 ### Android（Termux）
 
@@ -186,7 +186,7 @@ bash termux/run-web.sh                                                          
 
 ### 从源代码构建
 
-开发者构建说明见 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#从源代码构建开发者)（需 Rust、Node、Python）。
+开发者构建说明见 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#building-from-source-developers)（需 Rust、Node、Python）。
 
 ### Android（Termux）
 
