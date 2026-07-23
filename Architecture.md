@@ -33,6 +33,7 @@ flowchart TB
 - **yt-dlp**: does the actual site-specific extraction/downloading.
 - **ffmpeg**: bundled alongside the packaged app for format conversion and remuxing; invoked as a subprocess, not linked into the binary — see [FAQ](FAQ#licensing) for why that matters for licensing.
 - **AI Orchestrator** (optional, off by default until you add an API key): a small pipeline of separate OpenRouter models — PLANNER drafts a plan, EXECUTOR turns it into concrete engine calls, a deterministic (non-AI) safety guard checks the calls against an allowlist, CHECKER reviews the result, and only after **you click Confirm** does anything touch the filesystem. A SUMMARIZER explains what happened afterward. No step in this pipeline can execute a file operation before your explicit confirmation.
+- **Alternate frontends** (`web_app.py`, `cli.py`, `tui/`, added v4.1.0/v4.1.0/v4.3.0 respectively): none of them talk to yt-dlp/ffmpeg directly — all three drive the exact same `engine/` package as the desktop app. `tui/` (interactive terminal UI, built with [Textual](https://textual.textualize.io)) runs downloads/conversions on a background worker thread and marshals every UI update back through `call_from_thread`, mirroring the Rust shell's own async/`spawn_blocking` pattern above.
 
 ### Branches and releases
 
@@ -81,6 +82,7 @@ flowchart TB
 - **yt-dlp**：實際負責各網站的特定擷取/下載邏輯。
 - **ffmpeg**：與封裝好的 app 一起內建，用於格式轉換與重新封裝；以子行程方式呼叫，並未連結進執行檔本身——授權相關原因見 [FAQ](FAQ#licensing-授權)。
 - **AI 協調器**（選用，預設關閉，需自行加入 API Key）：由多個獨立 OpenRouter 模型組成的小型流水線——PLANNER 起草計畫、EXECUTOR 轉成具體引擎呼叫、一個確定性（非 AI）安全守門機制依白名單檢查呼叫內容、CHECKER 審查結果，**唯有你按下「確認」後**才會真正動到檔案系統。事後由 SUMMARIZER 說明發生了什麼。此流水線中沒有任何一步能在你明確確認前執行檔案操作。
+- **其他前端**（`web_app.py`、`cli.py`、`tui/`，分別於 v4.1.0／v4.1.0／v4.3.0 加入）：三者都不會直接呼叫 yt-dlp/ffmpeg——全部驅動跟桌面版完全相同的 `engine/` 模組。`tui/`（互動式終端介面，用 [Textual](https://textual.textualize.io) 建置）在背景執行緒跑下載/轉換，並透過 `call_from_thread` 把每次畫面更新送回主執行緒，呼應上面 Rust 外殼自己的 async/`spawn_blocking` 模式。
 
 ### 分支與發布
 
@@ -129,6 +131,7 @@ flowchart TB
 - **yt-dlp**：实际负责各网站的特定提取/下载逻辑。
 - **ffmpeg**：与打包好的 app 一起内置，用于格式转换与重新封装；以子进程方式调用，并未链接进可执行文件本身——许可证相关原因见 [FAQ](FAQ#licensing-许可证)。
 - **AI 协调器**（可选，默认关闭，需自行添加 API Key）：由多个独立 OpenRouter 模型组成的小型流水线——PLANNER 起草计划、EXECUTOR 转成具体引擎调用、一个确定性（非 AI）安全守门机制依白名单检查调用内容、CHECKER 审查结果，**只有你点击「确认」后**才会真正动到文件系统。事后由 SUMMARIZER 说明发生了什么。此流水线中没有任何一步能在你明确确认前执行文件操作。
+- **其他前端**（`web_app.py`、`cli.py`、`tui/`，分别于 v4.1.0／v4.1.0／v4.3.0 加入）：三者都不会直接调用 yt-dlp/ffmpeg——全部驱动跟桌面版完全相同的 `engine/` 模块。`tui/`（交互式终端界面，用 [Textual](https://textual.textualize.io) 构建）在后台线程运行下载/转换，并通过 `call_from_thread` 把每次界面更新送回主线程，呼应上面 Rust 外壳自己的 async/`spawn_blocking` 模式。
 
 ### 分支与发布
 

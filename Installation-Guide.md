@@ -55,6 +55,21 @@ Some sites (Douyin, private TikTok/Instagram) need a login cookie:
 
 See the [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#building-from-source-developers) for developer build instructions (Rust, Node, Python required).
 
+### Terminal UI (TUI)
+
+Prefer the keyboard, or working over SSH? **V4.3** adds a full interactive
+terminal interface (built with [Textual](https://textual.textualize.io)) with
+the same Download / Convert / Log tabs as the desktop app, driving the same
+engine:
+
+```bash
+pip install -r requirements-tui.txt   # yt-dlp + textual (ffmpeg on PATH)
+python -m tui                         # or: python -m tui --lang zh_tw
+```
+
+Press `d` to toggle light/dark, `q` to quit. Language is fixed at launch via
+`--lang` (like `cli.py`) rather than switchable mid-session.
+
 ### Android (Termux)
 
 No desktop app on Android, but you can run the engine from a terminal via
@@ -122,6 +137,20 @@ Full guide: [termux/README.md](https://github.com/SpaceSquare640/Multimedia_Down
 
 開發者建置說明見 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#building-from-source-developers)（需 Rust、Node、Python）。
 
+### 終端機介面（TUI）
+
+想用鍵盤操作，或是透過 SSH 遠端使用？**V4.3** 新增了完整的互動式終端介面（用
+[Textual](https://textual.textualize.io) 建置），跟桌面版一樣有下載/轉換/日誌
+分頁，驅動同一套引擎：
+
+```bash
+pip install -r requirements-tui.txt   # yt-dlp + textual（ffmpeg 需在 PATH 上）
+python -m tui                         # 或：python -m tui --lang zh_tw
+```
+
+按 `d` 切換亮/暗主題，`q` 離開。語言在啟動時透過 `--lang` 決定（跟 `cli.py`
+一樣），啟動後無法即時切換。
+
 ### Android（Termux）
 
 Android 沒有桌面版，但可透過 [Termux](https://termux.dev) 在終端機執行引擎——用 CLI 或手機瀏覽器的 Web 版：
@@ -187,6 +216,20 @@ bash termux/run-web.sh                                                          
 ### 从源代码构建
 
 开发者构建说明见 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md#building-from-source-developers)（需 Rust、Node、Python）。
+
+### 终端界面（TUI）
+
+想用键盘操作，或是通过 SSH 远程使用？**V4.3** 新增了完整的交互式终端界面（用
+[Textual](https://textual.textualize.io) 构建），跟桌面版一样有下载/转换/日志
+标签页，驱动同一套引擎：
+
+```bash
+pip install -r requirements-tui.txt   # yt-dlp + textual（ffmpeg 需在 PATH 上）
+python -m tui                         # 或：python -m tui --lang zh_cn
+```
+
+按 `d` 切换浅/深色主题，`q` 退出。语言在启动时通过 `--lang` 决定（跟 `cli.py`
+一样），启动后无法即时切换。
 
 ### Android（Termux）
 
