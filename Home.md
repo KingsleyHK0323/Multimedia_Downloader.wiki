@@ -6,7 +6,7 @@
 
 ## English
 
-Welcome! This wiki has deeper documentation than the [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md). Quick links:
+Welcome! This wiki has deeper documentation than the [README](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/README.md). Quick links:
 
 | Page | What's there |
 | --- | --- |
@@ -18,10 +18,10 @@ Welcome! This wiki has deeper documentation than the [README](https://github.com
 
 ### Which version?
 
-- **V4.x (current, recommended)** — native desktop app (Windows/Linux/macOS) with an AI assistant, plus a deployable web version and Android/Termux support. [Download the latest release](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest) · see [Roadmap](Roadmap) for what shipped in each version.
-- **[V3.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/v3.0.0)** — legacy, still functional. Python tkinter GUI + Flask web app.
+- **V4.x (current, recommended)** — native desktop app (Windows/Linux/macOS) with an AI assistant, plus a deployable web version and Android/Termux support. [Download the latest release](https://github.com/KingsleyHK0323/Multimedia_Downloader/releases/latest) · see [Roadmap](Roadmap) for what shipped in each version.
+- **[V3.0](https://github.com/KingsleyHK0323/Multimedia_Downloader/tree/v3.0.0)** — legacy, still functional. Python tkinter GUI + Flask web app.
 
-The latest code is on `main`; each past release is preserved as a git tag (see [Architecture](Architecture#branches-and-releases)).
+The latest code is on `Source_Code`; each past release is preserved as a git tag (see [Architecture](Architecture#branches-and-releases)).
 
 ### Language
 
@@ -29,13 +29,13 @@ This wiki is maintained in English, 繁體中文, and 简体中文. The main rep
 
 ### License
 
-MIT for this project's own code; the bundled ffmpeg is GPLv3. See [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/THIRD-PARTY-NOTICES.md) and the [FAQ](FAQ#licensing).
+Current project code is licensed under the [PolyForm Noncommercial License 1.0.0](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/LICENSE); the bundled ffmpeg is GPLv3. See [THIRD-PARTY-NOTICES.md](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/THIRD-PARTY-NOTICES.md) and the [FAQ](FAQ#licensing).
 
 ---
 
 ## 繁體中文
 
-歡迎！這個 wiki 提供比 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md) 更深入的文件。快速導覽：
+歡迎！這個 wiki 提供比 [README](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/README.md) 更深入的文件。快速導覽：
 
 | 頁面 | 內容 |
 | --- | --- |
@@ -47,10 +47,10 @@ MIT for this project's own code; the bundled ffmpeg is GPLv3. See [THIRD-PARTY-N
 
 ### 該用哪一版？
 
-- **V4.x（目前版本，推薦使用）** — 原生桌面 app（Windows/Linux/macOS），含 AI 助手，另有可部署的網頁版與 Termux Android 支援。[下載最新版](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)．各版本內容見 [Roadmap](Roadmap)。
-- **[V3.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/v3.0.0)** — 舊版，仍可運作。Python tkinter GUI + Flask 網頁版。
+- **V4.x（目前版本，推薦使用）** — 原生桌面 app（Windows/Linux/macOS），含 AI 助手，另有可部署的網頁版與 Termux Android 支援。[下載最新版](https://github.com/KingsleyHK0323/Multimedia_Downloader/releases/latest)．各版本內容見 [Roadmap](Roadmap)。
+- **[V3.0](https://github.com/KingsleyHK0323/Multimedia_Downloader/tree/v3.0.0)** — 舊版，仍可運作。Python tkinter GUI + Flask 網頁版。
 
-最新程式碼在 `main` 上；每個過往版本以 git tag 保存（見 [Architecture](Architecture#分支與發布)）。
+最新程式碼在 `Source_Code` 上；每個過往版本以 git tag 保存（見 [Architecture](Architecture#分支與發布)）。
 
 ### 語言
 
@@ -58,13 +58,13 @@ MIT for this project's own code; the bundled ffmpeg is GPLv3. See [THIRD-PARTY-N
 
 ### 授權
 
-本專案自身程式碼採 MIT；內建的 ffmpeg 為 GPLv3。見 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/THIRD-PARTY-NOTICES.md) 與 [FAQ](FAQ#licensing-授權)。
+本專案現行程式碼採用 [PolyForm Noncommercial License 1.0.0](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/LICENSE)；內建的 ffmpeg 為 GPLv3。見 [THIRD-PARTY-NOTICES.md](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/THIRD-PARTY-NOTICES.md) 與 [FAQ](FAQ#授權說明)。
 
 ---
 
 ## 简体中文
 
-欢迎！这个 wiki 提供比 [README](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/README.md) 更深入的文档。快速导览：
+欢迎！这个 wiki 提供比 [README](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/README.md) 更深入的文档。快速导览：
 
 | 页面 | 内容 |
 | --- | --- |
@@ -76,10 +76,10 @@ MIT for this project's own code; the bundled ffmpeg is GPLv3. See [THIRD-PARTY-N
 
 ### 该用哪一版？
 
-- **V4.x（当前版本，推荐使用）** — 原生桌面 app（Windows/Linux/macOS），含 AI 助手，另有可部署的网页版与 Termux Android 支持。[下载最新版](https://github.com/SpaceSquare640/Multimedia_Downloader/releases/latest)．各版本内容见 [Roadmap](Roadmap)。
-- **[V3.0](https://github.com/SpaceSquare640/Multimedia_Downloader/tree/v3.0.0)** — 旧版，仍可运行。Python tkinter GUI + Flask 网页版。
+- **V4.x（当前版本，推荐使用）** — 原生桌面 app（Windows/Linux/macOS），含 AI 助手，另有可部署的网页版与 Termux Android 支持。[下载最新版](https://github.com/KingsleyHK0323/Multimedia_Downloader/releases/latest)．各版本内容见 [Roadmap](Roadmap)。
+- **[V3.0](https://github.com/KingsleyHK0323/Multimedia_Downloader/tree/v3.0.0)** — 旧版，仍可运行。Python tkinter GUI + Flask 网页版。
 
-最新代码在 `main` 上；每个过往版本以 git tag 保存（见 [Architecture](Architecture#分支与发布)）。
+最新代码在 `Source_Code` 上；每个过往版本以 git tag 保存（见 [Architecture](Architecture#分支与发布)）。
 
 ### 语言
 
@@ -87,4 +87,6 @@ MIT for this project's own code; the bundled ffmpeg is GPLv3. See [THIRD-PARTY-N
 
 ### 许可证
 
-本项目自身代码采用 MIT；内置的 ffmpeg 为 GPLv3。见 [THIRD-PARTY-NOTICES.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/THIRD-PARTY-NOTICES.md) 与 [FAQ](FAQ#licensing-许可证)。
+本项目现行代码采用 [PolyForm Noncommercial License 1.0.0](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/LICENSE)；内置的 ffmpeg 为 GPLv3。见 [THIRD-PARTY-NOTICES.md](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/Source_Code/THIRD-PARTY-NOTICES.md) 与 [FAQ](FAQ#许可证说明)。
+
+<!-- OpenAI-Codex_format_architecture -->
