@@ -72,17 +72,38 @@ Press `d` to toggle light/dark, `q` to quit. Language is fixed at launch via
 
 ### Android (Termux)
 
-No desktop app on Android, but you can run the engine from a terminal via
-[Termux](https://termux.dev) — as a CLI or the web UI in your browser:
+In a fresh [Termux](https://termux.dev) session, upgrade the installed packages first. The following commands use the v4.3.25 source release. Run each step after the previous one succeeds, then choose CLI or Web.
 
 ```bash
-pkg install -y git && git clone https://github.com/SpaceSquare640/Multimedia_Downloader.git
+cd "$HOME" &&
+pkg upgrade &&
+pkg install git python python-pip ffmpeg &&
+git clone --branch v4.3.25 --depth 1 https://github.com/KingsleyHK0323/Multimedia_Downloader.git &&
 cd Multimedia_Downloader
-bash termux/run-cli.sh download "https://youtu.be/XXXX" -o ~/storage/downloads -f mp4   # CLI
-bash termux/run-web.sh                                                                  # web UI
 ```
 
-Full guide: [termux/README.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/termux/README.md).
+**CLI.** Install the engine dependencies and list the available formats:
+
+```bash
+python -m pip install -r engine/requirements.txt &&
+bash termux/run-cli.sh formats
+```
+
+**Web.** Install the server dependencies and build the frontend from the same checkout:
+
+```bash
+python -m pip install -r requirements-web.txt &&
+pkg install nodejs-lts npm &&
+npm ci --prefix frontend &&
+npm run build:frontend:web &&
+MMDL_DOWNLOADS="$HOME/Multimedia-Downloads" bash termux/run-web.sh
+```
+
+Open `http://127.0.0.1:8080` in the phone browser after the server starts.
+
+If the frontend cannot build on Android, keep the Web Python dependencies on the phone. On a computer with Node.js and npm, clone the same tag and compare `git rev-parse HEAD` on both devices. If the full SHAs match, run `npm ci --prefix frontend` and `npm run build:frontend:web` on the computer. Copy the generated `frontend/dist/` to the same path in a fresh phone checkout. Check that `frontend/dist/index.html` exists, then run the last launcher command above. To transfer files through Android’s shared Downloads folder, first run `termux-setup-storage` on the phone and grant access.
+
+The [v4.3.25 release](https://github.com/KingsleyHK0323/Multimedia_Downloader/releases/tag/v4.3.25) has six desktop installers and no `frontend-dist.zip`. See the [Termux guide for this version](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/v4.3.25/termux/README.md) for storage access and troubleshooting.
 
 ---
 
@@ -153,16 +174,38 @@ python -m tui                         # 或：python -m tui --lang zh_tw
 
 ### Android（Termux）
 
-Android 沒有桌面版，但可透過 [Termux](https://termux.dev) 在終端機執行引擎——用 CLI 或手機瀏覽器的 Web 版：
+在新安裝的 [Termux](https://termux.dev) 中，先升級已安裝的套件。以下指令使用 v4.3.25 版原始碼。每一步成功後再執行下一步，然後選擇命令列或網頁版。
 
 ```bash
-pkg install -y git && git clone https://github.com/SpaceSquare640/Multimedia_Downloader.git
+cd "$HOME" &&
+pkg upgrade &&
+pkg install git python python-pip ffmpeg &&
+git clone --branch v4.3.25 --depth 1 https://github.com/KingsleyHK0323/Multimedia_Downloader.git &&
 cd Multimedia_Downloader
-bash termux/run-cli.sh download "https://youtu.be/XXXX" -o ~/storage/downloads -f mp4   # CLI
-bash termux/run-web.sh                                                                  # Web 版
 ```
 
-完整說明：[termux/README.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/termux/README.md)。
+**命令列。** 安裝引擎相依套件並列出可用格式：
+
+```bash
+python -m pip install -r engine/requirements.txt &&
+bash termux/run-cli.sh formats
+```
+
+**網頁版。** 安裝伺服器相依套件，並從同一份原始碼建置前端：
+
+```bash
+python -m pip install -r requirements-web.txt &&
+pkg install nodejs-lts npm &&
+npm ci --prefix frontend &&
+npm run build:frontend:web &&
+MMDL_DOWNLOADS="$HOME/Multimedia-Downloads" bash termux/run-web.sh
+```
+
+伺服器啟動後，用手機瀏覽器開啟 `http://127.0.0.1:8080`。
+
+若 Android 無法建置前端，手機仍須安裝網頁版的 Python 相依套件。在備有 Node.js 與 npm 的電腦複製相同版本標籤，兩端分別執行 `git rev-parse HEAD`。確認完整 SHA 相同後，在電腦執行 `npm ci --prefix frontend` 及 `npm run build:frontend:web`，將產生的 `frontend/dist/` 複製到手機新工作目錄的相同位置。確認 `frontend/dist/index.html` 存在，再執行上方最後一行啟動指令。如經 Android 共用下載資料夾傳送檔案，先在手機執行 `termux-setup-storage` 並授予權限。
+
+[v4.3.25 發行頁](https://github.com/KingsleyHK0323/Multimedia_Downloader/releases/tag/v4.3.25)提供六個桌面安裝檔，沒有 `frontend-dist.zip`。儲存空間授權與疑難排解請見[此版本的 Termux 指南](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/v4.3.25/termux/README.md)。
 
 ---
 
@@ -233,13 +276,37 @@ python -m tui                         # 或：python -m tui --lang zh_cn
 
 ### Android（Termux）
 
-Android 没有桌面版，但可通过 [Termux](https://termux.dev) 在终端运行引擎——用 CLI 或手机浏览器的 Web 版：
+在新安装的 [Termux](https://termux.dev) 中，先升级已安装的软件包。以下命令使用 v4.3.25 版源代码。每一步成功后再执行下一步，然后选择命令行或网页版。
 
 ```bash
-pkg install -y git && git clone https://github.com/SpaceSquare640/Multimedia_Downloader.git
+cd "$HOME" &&
+pkg upgrade &&
+pkg install git python python-pip ffmpeg &&
+git clone --branch v4.3.25 --depth 1 https://github.com/KingsleyHK0323/Multimedia_Downloader.git &&
 cd Multimedia_Downloader
-bash termux/run-cli.sh download "https://youtu.be/XXXX" -o ~/storage/downloads -f mp4   # CLI
-bash termux/run-web.sh                                                                  # Web 版
 ```
 
-完整说明：[termux/README.md](https://github.com/SpaceSquare640/Multimedia_Downloader/blob/main/termux/README.md)。
+**命令行。** 安装引擎依赖并列出可用格式：
+
+```bash
+python -m pip install -r engine/requirements.txt &&
+bash termux/run-cli.sh formats
+```
+
+**网页版。** 安装服务器依赖，并从同一份源代码构建前端：
+
+```bash
+python -m pip install -r requirements-web.txt &&
+pkg install nodejs-lts npm &&
+npm ci --prefix frontend &&
+npm run build:frontend:web &&
+MMDL_DOWNLOADS="$HOME/Multimedia-Downloads" bash termux/run-web.sh
+```
+
+服务器启动后，用手机浏览器打开 `http://127.0.0.1:8080`。
+
+若 Android 无法构建前端，手机仍须安装网页版的 Python 依赖。在装有 Node.js 和 npm 的电脑上克隆相同版本标签，在两端分别运行 `git rev-parse HEAD`。确认完整 SHA 相同后，在电脑上运行 `npm ci --prefix frontend` 和 `npm run build:frontend:web`，将生成的 `frontend/dist/` 复制到手机新工作目录的相同位置。确认 `frontend/dist/index.html` 存在，再运行上方最后一行启动命令。如通过 Android 共享下载文件夹传输文件，先在手机运行 `termux-setup-storage` 并授予权限。
+
+[v4.3.25 发布页](https://github.com/KingsleyHK0323/Multimedia_Downloader/releases/tag/v4.3.25)提供六个桌面安装文件，没有 `frontend-dist.zip`。存储访问权限与故障排查请见[此版本的 Termux 指南](https://github.com/KingsleyHK0323/Multimedia_Downloader/blob/v4.3.25/termux/README.md)。
+
+<!-- OpenAI-Codex: updated the three Termux installation sections. -->
